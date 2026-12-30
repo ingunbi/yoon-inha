@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="paper" data-font-size="medium">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>윤인하</title>
+  <meta name="description" content="윤인하 단편소설" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@300;400;500&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <div id="reading-progress" class="reading-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a href="#/" class="site-title">윤인하</a>
+      <nav class="site-nav" aria-label="메뉴">
+        <a href="#/" class="nav-item" data-nav="list">글</a>
+        <a href="#/about" class="nav-item" data-nav="about">소개</a>
+        <button type="button" class="nav-item nav-btn" id="theme-toggle" aria-label="화면 테마 전환">어둡게</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="page-wrap" aria-live="polite"></main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <span>윤인하</span>
+    </div>
+  </footer>
+
+  <script src="./data/stories.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>
